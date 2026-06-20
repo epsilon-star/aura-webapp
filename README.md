@@ -1,20 +1,69 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Specialty Coffee Webshop
 
-# Run and deploy your AI Studio app
+A premium specialty coffee and espresso webshop built with React and Vite. Browse artisanal roasts, explore tasting notes, and shop through a polished, responsive storefront.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/1bec0f72-8c17-4ddd-8bcb-1548e5d3100f
+- Product catalog with detailed tasting notes and pricing
+- Shopping cart and checkout flow
+- Customer profile and order history
+- Content management for products and storefront copy
+- RTL-friendly layout with Persian typography support
+- Smooth page transitions powered by Motion
+
+## Prerequisites
+
+- [Node.js](https://nodejs.org/) (v18 or later recommended)
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
-
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+   ```bash
+   npm install
+   ```
+
+2. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Available Scripts
+
+| Command         | Description                          |
+| --------------- | ------------------------------------ |
+| `npm run dev`     | Start the Vite dev server on port 3000 |
+| `npm run build`   | Build the app for production         |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint`    | Run TypeScript type checks           |
+| `npm run clean`   | Remove build artifacts               |
+
+## Tech Stack
+
+- **React 19** — UI framework
+- **Vite 6** — Build tool and dev server
+- **Tailwind CSS 4** — Utility-first styling
+- **Motion** — Animations and transitions
+- **Lucide React** — Icon set
+- **TypeScript** — Static typing
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── layout/     # Navbar, Footer
+│   ├── shop/       # Store views (Home, Shop, Checkout, CMS, etc.)
+│   └── ui/         # Shared UI primitives
+├── context/        # Global app state and routing
+├── data/           # Product catalog and localized content
+├── assets/         # Fonts, images, and static files
+└── utils/          # Helpers (e.g. Persian digit formatting)
+```
+
+## License
+
+Apache-2.0
