@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Vazirmatn:wght@100..900&family=Fira+Code:wght@300..700&display=swap');
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Ahang';
+  src: url('./assets/fonts/Ahang-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ahang';
+  src: url('./assets/fonts/Ahang-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ahang';
+  src: url('./assets/fonts/Ahang-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-serif: "Ahang", "Playfair Display", Georgia, serif;
+  --font-sans: "Ahang", "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Ahang", "Fira Code", ui-monospace, SFMono-Regular, monospace;
+
+  --color-espresso-950: #1B0F0A;
+  --color-espresso-900: #2C1810;
+  --color-espresso-800: #452619;
+  --color-espresso-700: #633e2b;
+  --color-espresso-600: #8C5F47;
+  --color-espresso-500: #A67B62;
+  --color-espresso-400: #C29C85;
+  --color-espresso-300: #DBBCA9;
+  --color-espresso-200: #EFE0D5;
+  --color-espresso-100: #F2EDE4; /* Light coffee greige */
+  --color-espresso-50: #FDFBF7;  /* Pure Warm Editorial Cream background */
+
+  --color-terracotta-500: #D48C45; /* Brand Caramel Gold accent */
+  --color-terracotta-600: #BE7832;
+  --color-terracotta-700: #A15D1A;
+  --color-terracotta-100: #FAF2E8;
+
+  --color-cream-100: #F2EDE4;
+  --color-cream-50: #FDFBF7;
+}
+
+@layer base {
+  body, h1, h2, h3, h4, h5, h6, input, select, textarea, button {
+    font-family: var(--font-sans);
+  }
+  body {
+    background-color: var(--color-espresso-50);
+    color: var(--color-espresso-900);
+    direction: rtl;
+    text-align: right;
+  }
+}
+

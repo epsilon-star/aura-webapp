@@ -1,0 +1,6 @@
+{
+  "name": "Specialty Coffee Webshop",
+  "description": "A premium specialty coffee and espresso webshop, featuring artisanal roasts, tasting notes, and a seamless visual shopping experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
